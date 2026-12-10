@@ -28,5 +28,5 @@
 20. [Succès](20_Succes.md)
 21. [Monétisation](21_Monetisation.md)
 22. [Instructions pour Claude](22_Instructions_Claude.md)
-23. [Instructions pour ChatGPT](23_Instructions_ChatGPT.md)
+23. [Instructions pour Codex](23_Instructions_Codex.md)
 24. [Feuille de route](24_Feuille_de_Route.md)
