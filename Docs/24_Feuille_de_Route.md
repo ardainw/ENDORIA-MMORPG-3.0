@@ -5,14 +5,13 @@
 | Responsable | Travail | Livrable |
 | --- | --- | --- |
 | **Claude** | Code en Luau, intègre les assets et les interfaces dans Roblox Studio, prépare les tests et corrige les bugs. | Scripts, modules et scènes testables, avec les scénarios à vérifier. |
-| **ChatGPT** | Crée les textures 2D, icônes, concepts de personnages et d’environnements, maquettes d’interface et références pour les animations et effets. | Images et fiches visuelles prêtes à transmettre, avec noms, dimensions et usage. |
+| **Codex** | Crée les textures 2D, icônes, concepts de personnages et d’environnements, maquettes d’interface et références pour les animations et effets. Tient aussi à jour les tâches et la documentation sur GitHub. | Images et fiches visuelles prêtes à transmettre, avec noms, dimensions et usage. |
 | **Créateur 3D** · à désigner | Modélise, texture et prépare les éléments 3D lorsque le projet en a besoin. Prépare aussi les rigs et animations qui seront importés dans Studio. | Modèles, matériaux et animations importables, à partir des références approuvées. |
-| **Codex** | Tient à jour les chapitres, la feuille de route, la liste des tâches et les liens vers les fichiers sur GitHub. | Documentation versionnée et état des tâches par jalon. |
 | **Porteur du projet** | Valide les règles et le style, teste le résultat en jeu et décide quand passer au jalon suivant. | Retours de test et décisions consignées dans GitHub. |
 
 ### Premier lot de production
 
-| Étape | Claude · code et intégration | ChatGPT · textures et visuels |
+| Étape | Claude · code et intégration | Codex · textures et visuels |
 | --- | --- | --- |
 | Fondations | Déplacement, caméra, inventaire, équipement et sauvegarde | Maquette de l’inventaire, grille, cadres d’objets et icônes de base |
 | Combat et classe pilote | Attaque, compétences, ennemi, dégâts et XP | Concept de la classe et de l’ennemi, texture de l’arme, icônes de compétences et références d’effets |
@@ -49,7 +48,7 @@ Construire un parcours complet à Astralis et dans une zone de départ. Le joueu
 ## Répartition du travail
 
 - [Claude](22_Instructions_Claude.md) développe et teste chaque module dans Roblox Studio. Pour chaque jalon, il documente les scénarios vérifiés et les problèmes ouverts.
-- [ChatGPT](23_Instructions_ChatGPT.md) prépare les maquettes, icônes, textures et effets du prochain jalon. Commencer par les éléments nécessaires au parcours jouable.
+- Codex prépare les maquettes, icônes, textures et effets du prochain jalon. Commencer par les éléments nécessaires au parcours jouable.
 - La documentation GitHub conserve les règles et les décisions. Toute valeur encore ouverte reste indiquée dans le chapitre concerné jusqu’à validation.
 
 ## Décisions à valider avant de fixer des dates
