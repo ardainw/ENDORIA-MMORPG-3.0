@@ -1,5 +1,28 @@
 # Chapitre 24 — Feuille de route de développement
 
+## Qui fait quoi
+
+| Responsable | Travail | Livrable |
+| --- | --- | --- |
+| **Claude** | Code en Luau, intègre les assets et les interfaces dans Roblox Studio, prépare les tests et corrige les bugs. | Scripts, modules et scènes testables, avec les scénarios à vérifier. |
+| **ChatGPT** | Crée les textures 2D, icônes, concepts de personnages et d’environnements, maquettes d’interface et références pour les animations et effets. | Images et fiches visuelles prêtes à transmettre, avec noms, dimensions et usage. |
+| **Créateur 3D** · à désigner | Modélise, texture et prépare les éléments 3D lorsque le projet en a besoin. Prépare aussi les rigs et animations qui seront importés dans Studio. | Modèles, matériaux et animations importables, à partir des références approuvées. |
+| **Codex** | Tient à jour les chapitres, la feuille de route, la liste des tâches et les liens vers les fichiers sur GitHub. | Documentation versionnée et état des tâches par jalon. |
+| **Porteur du projet** | Valide les règles et le style, teste le résultat en jeu et décide quand passer au jalon suivant. | Retours de test et décisions consignées dans GitHub. |
+
+### Premier lot de production
+
+| Étape | Claude · code et intégration | ChatGPT · textures et visuels |
+| --- | --- | --- |
+| Fondations | Déplacement, caméra, inventaire, équipement et sauvegarde | Maquette de l’inventaire, grille, cadres d’objets et icônes de base |
+| Combat et classe pilote | Attaque, compétences, ennemi, dégâts et XP | Concept de la classe et de l’ennemi, texture de l’arme, icônes de compétences et références d’effets |
+| Récolte et artisanat | Nœuds de récolte, inventaire de ressources, recettes et fabrication | Textures de minerais et de bois, icônes des composants et de la clé, maquette de l’atelier |
+| Premier donjon | Entrée, caméra, salles, boss, parchemins, butin et tests en groupe | Références du décor et du boss, textures de murs et de sols, icônes de parchemins et signaux visuels des attaques |
+| Économie et social | Banque, marché, guildes, maisons et collections | Maquettes du marché et du Codex, icônes de monnaie, d’objets et de succès, références de mobilier |
+| Fin de jeu | Boss mondiaux, dieux, Forge divine et Prestige | Concepts des boss et des dieux, textures divines, icônes de fragments et références d’effets de combat |
+
+Pour chaque tâche, Codex note le responsable, le résultat attendu et les fichiers approuvés dans GitHub. Claude intègre les éléments visuels approuvés et fournit une version testable. Le porteur du projet valide le rendu en jeu.
+
 ## Premier objectif jouable
 
 Construire un parcours complet à Astralis et dans une zone de départ. Le joueur choisit une classe, combat un monstre, récupère des ressources, fabrique un équipement, puis termine un donjon. Il retrouve ensuite sa progression après s’être reconnecté. Ce parcours sert de référence aux tests avant d’étendre le contenu.
