@@ -1,22 +1,37 @@
-# Chapitre 24 — Feuille de route
+# Chapitre 24 — Feuille de route de développement
 
-| Phase | Périmètre |
-| ---: | --- |
-| 1 | Bases techniques, déplacement, statistiques, inventaire et sauvegarde |
-| 2 | Classes, compétences et combats |
-| 3 | Métiers, ressources et artisanat |
-| 4 | Premiers donjons |
-| 5 | Économie et hôtel des ventes |
-| 6 | Guildes et maisons |
-| 7 | Boss mondiaux |
-| 8 | Dieux |
-| 9 | Forge et artisanat divins |
-| 10 | Prestige |
-| 11 | Codex et succès |
-| 12 | Dieu de la Mort et préparation des futures extensions |
+## Premier objectif jouable
 
-Chaque phase respecte les [règles absolues](00_Regles_Absolues.md). Tester les modules concernés avant de s’appuyer dessus pour la phase suivante.
+Construire un parcours complet à Astralis et dans une zone de départ. Le joueur choisit une classe, combat un monstre, récupère des ressources, fabrique un équipement, puis termine un donjon. Il retrouve ensuite sa progression après s’être reconnecté. Ce parcours sert de référence aux tests avant d’étendre le contenu.
 
-## À valider
+| Jalon | Livrable jouable | Critère de sortie |
+| --- | --- | --- |
+| 1 · Fondations | Déplacement, caméra du monde ouvert, inventaire, équipement, statistiques et sauvegarde | Un joueur se reconnecte avec le même personnage, le même équipement et le même inventaire. Une sauvegarde en échec ne remplace pas une sauvegarde valide. |
+| 2 · Combat et classes | Une classe pilote, un ennemi et des récompenses, puis extension aux six classes et au Sanctuaire des héros | Un joueur peut essayer sa classe, vaincre un ennemi, gagner de l’XP et investir ses points. Les dégâts et récompenses sont validés par le serveur. |
+| 3 · Métiers et artisanat | Récolte, recettes simples et fabrication d’une clé par le Bricoleur | Le joueur récolte les composants, fabrique un objet et l’équipe. Un ingrédient manquant bloque la recette. |
+| 4 · Premier donjon | Un donjon de trois salles et un boss final, avec clé, vue du dessus et choix de parchemins | Le donjon peut être terminé en solo et à quatre. L’expiration du temps et la sortie retirent les bonus temporaires. Les récompenses ne peuvent pas être perçues deux fois. |
+| 5 · Économie | Banque, échanges et hôtel des ventes d’Astralis | Une vente, une annonce expirée et une récupération après reconnexion passent les tests. Un objet lié au compte ne peut pas être mis en vente. |
+| 6 · Social et collections | Guildes, maisons, Codex, succès, familiers et montures | Les droits de la banque de guilde sont vérifiés. Le Codex et les succès enregistrent leur progression après reconnexion. Les bonus des familiers et les règles de déplacement des montures restent distincts des achats cosmétiques. |
+| 7 · Fin de jeu | Premier boss mondial, cycle des quatre dieux, Forge divine et Prestige | Le boss mondial termine correctement son événement en cas de victoire ou d’échec. Le joueur peut fabriquer un objet divin, le conserver après un Prestige et retrouver sa puissance selon la règle d’éveil validée. |
+| 8 · Préparation du lancement | Parcours d’accueil, équilibrage, validation des sauvegardes et boutique cosmétique | Le parcours fonctionne en solo et en groupe sur les appareils ciblés. Les achats ne donnent aucun avantage de combat ni de progression. |
+| 9 · Extensions | Dieu de la Mort et contenus associés | La rencontre et ses ressources mortelles suivent leur propre progression. Le parcours de fin de jeu existant reste accessible. |
 
-Placement des familiers, des montures et de la boutique dans le calendrier de développement.
+## Ordre des dépendances
+
+- **Sauvegarde et inventaire** avant les récompenses persistantes, l’artisanat et le commerce.
+- **Combat et Bricoleur** avant le premier donjon. Commencer par une recette de clé et une seule difficulté jouable.
+- **Commerce** après les tests d’inventaire et de reconnexion, avec validation côté serveur du prix, de la propriété et de la livraison.
+- **Dieux et Forge divine** avant le Prestige complet. Les [boss mondiaux](10_Boss_Mondiaux.md) suivent leur propre progression et leur propre table de récompenses.
+
+## Répartition du travail
+
+- [Claude](22_Instructions_Claude.md) développe et teste chaque module dans Roblox Studio. Pour chaque jalon, il documente les scénarios vérifiés et les problèmes ouverts.
+- [ChatGPT](23_Instructions_ChatGPT.md) prépare les maquettes, icônes, textures et effets du prochain jalon. Commencer par les éléments nécessaires au parcours jouable.
+- La documentation GitHub conserve les règles et les décisions. Toute valeur encore ouverte reste indiquée dans le chapitre concerné jusqu’à validation.
+
+## Décisions à valider avant de fixer des dates
+
+- Choisir la classe pilote, la zone de départ et le premier donjon.
+- Fixer les formules et plafonds nécessaires au combat dans le [chapitre Statistiques](04_Statistiques.md).
+- Trancher le niveau de rééquipement divin après Prestige entre les chapitres [Progression](02_Progression.md) et [Équipements](06_Equipements.md).
+- Définir les appareils ciblés, le périmètre du lancement et le contenu de la boutique dans le respect des [règles absolues](00_Regles_Absolues.md).
