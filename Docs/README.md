@@ -1,6 +1,10 @@
 # Documentation d’Endoria
 
-## Chapitres publiés
+## Règles du projet
+
+- [00 — Règles absolues](00_Regles_Absolues.md)
+
+## Chapitres
 
 1. [Vision du projet](01_Vision_du_Projet.md)
 2. [Progression](02_Progression.md)
@@ -12,21 +16,17 @@
 8. [Artisanat](08_Artisanat.md)
 9. [Donjons](09_Donjons.md)
 10. [Boss mondiaux](10_Boss_Mondiaux.md)
-
-## Chapitres à venir
-
-- 00 · Règles absolues
-- 11 · Dieux
-- 12 · Dieu de la Mort
-- 13 · Économie
-- 14 · Hôtel des ventes
-- 15 · Guildes
-- 16 · Maisons
-- 17 · Familiers
-- 18 · Montures
-- 19 · Codex
-- 20 · Succès
-- 21 · Monétisation
-- 22 · Instructions pour Claude
-- 23 · Instructions pour ChatGPT
-- 24 · Feuille de route
+11. [Dieux](11_Dieux.md)
+12. [Dieu de la Mort](12_Dieu_de_la_Mort.md)
+13. [Économie](13_Economie.md)
+14. [Hôtel des ventes](14_Hotel_des_Ventes.md)
+15. [Guildes](15_Guildes.md)
+16. [Maisons](16_Maisons.md)
+17. [Familiers](17_Familiers.md)
+18. [Montures](18_Montures.md)
+19. [Codex](19_Codex.md)
+20. [Succès](20_Succes.md)
+21. [Monétisation](21_Monetisation.md)
+22. [Instructions pour Claude](22_Instructions_Claude.md)
+23. [Instructions pour ChatGPT](23_Instructions_ChatGPT.md)
+24. [Feuille de route](24_Feuille_de_Route.md)
