@@ -27,6 +27,8 @@ L’univers reste coloré, lisible, vivant et fantastique malgré la noirceur de
 
 Astralis est la capitale et le centre économique, social, commercial et artisanal du jeu. On y trouve la banque, l’hôtel des ventes, la banque de guilde, la Forge divine, le marché des PNJ, les portails de donjons, le Sanctuaire des dieux, les maisons des joueurs, la zone d’entraînement et le maître du Prestige.
 
+Autour du village de départ, quatre chemins mènent à la grotte des Veines au nord, au bois des Chênes à l’ouest, aux Champs du Levant à l’est et à l’étang des Roseaux au sud. La route est rejoint les régions de récolte jusqu’aux Jardins Sacrés. Les portails sont proposés comme raccourcis en plus des chemins.
+
 ## Caméra et essai des classes
 
 Le monde ouvert se joue à la troisième personne. La caméra passe automatiquement en vue du dessus à l’entrée dans un donjon pour faciliter la lecture des combats et la coopération.
@@ -39,7 +41,7 @@ Le joueur récolte, combat, obtient des ressources et fabrique des objets. En am
 
 ## Métiers, artisanat et économie
 
-Les meilleurs objets dépendent du farm, des métiers et de l’artisanat. Tous les métiers restent utiles jusqu’au contenu divin. Les métiers prévus sont mineur, bûcheron, pêcheur, forgeron, joaillier, alchimiste et bricoleur. Le bricoleur fabrique les clés des donjons.
+Les meilleurs objets dépendent du farm, des métiers et de l’artisanat. Tous les métiers restent utiles jusqu’au contenu divin. Les métiers prévus sont mineur, bûcheron, paysan, herboriste, pêcheur, forgeron, joaillier, alchimiste et bricoleur. Les niveaux et ressources figurent dans le [chapitre Métiers](07_Metiers.md). Le bricoleur fabrique les clés des donjons.
 
 L’économie repose principalement sur les joueurs. Elle comprend l’hôtel des ventes, les boutiques personnelles, la banque, la banque de guilde, le marché des PNJ et les commandes des PNJ. Les anciennes ressources doivent garder de la valeur.
 

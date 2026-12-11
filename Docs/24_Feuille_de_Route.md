@@ -26,6 +26,13 @@ Pour chaque tâche, Codex note le responsable, le résultat attendu et les fichi
 
 Construire un parcours complet à Astralis et dans une zone de départ. Le joueur choisit une classe, combat un monstre, récupère des ressources, fabrique un équipement, puis termine un donjon. Il retrouve ensuite sa progression après s’être reconnecté. Ce parcours sert de référence aux tests avant d’étendre le contenu.
 
+### Premier test à Astralis
+
+1. Jouer l’**Épéiste** avec l’épée en fer de test et parler au garde d’Astralis.
+2. Vérifier les quatre chemins vers la grotte, la forêt, les champs et l’étang. Récolter une herbe médicinale aux champs, puis valider la [recette de départ](08_Artisanat.md) avec les ingrédients nécessaires.
+3. Affronter un **gobelin éclaireur** près d’Astralis. Vérifier que son attaque laisse le temps de réagir et que les récompenses ne sont données qu’une fois.
+4. Quitter et reprendre la partie pour vérifier l’inventaire et la progression. Tester le donjon gobelin au jalon suivant du parcours.
+
 | Jalon | Livrable jouable | Critère de sortie |
 | --- | --- | --- |
 | 1 · Fondations | Déplacement, caméra du monde ouvert, inventaire, équipement, statistiques et sauvegarde | Un joueur se reconnecte avec le même personnage, le même équipement et le même inventaire. Une sauvegarde en échec ne remplace pas une sauvegarde valide. |
@@ -53,7 +60,7 @@ Construire un parcours complet à Astralis et dans une zone de départ. Le joueu
 
 ## Décisions à valider avant de fixer des dates
 
-- Choisir la classe pilote, la zone de départ et le premier donjon.
+- Valider en jeu l’Épéiste comme classe pilote, Astralis comme zone de départ et le donjon gobelin comme premier donjon.
 - Fixer les formules et plafonds nécessaires au combat dans le [chapitre Statistiques](04_Statistiques.md).
 - Trancher le niveau de rééquipement divin après Prestige entre les chapitres [Progression](02_Progression.md) et [Équipements](06_Equipements.md).
 - Définir les appareils ciblés, le périmètre du lancement et le contenu de la boutique dans le respect des [règles absolues](00_Regles_Absolues.md).
